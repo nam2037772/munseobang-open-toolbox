@@ -2,6 +2,39 @@
   {
     "source": "국토교통부",
     "category": "공지사항",
+    "title": "공공주택건설 사업계획 변경 승인(전주동서학)",
+    "date": "2026-12-09",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270707&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "자율주행자동차 시범운행지구 지정",
+    "date": "2026-12-09",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270702&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "인천국제공항 조류유인환경 관리구역 지형도면 고시",
+    "date": "2026-12-09",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270676&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
     "title": "공공개발용 토지비축사업계획 변경승인(문경역세권 도시개발사업 사업용지 비축사업)",
     "date": "2026-12-08",
     "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270621&mode=view&src=text&kw=000001",
@@ -82,6 +115,17 @@
     "title": "지적도와 토지대장을 합친 지적통합증명부 도입",
     "date": "2026-12-08",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092711&src=text&kw=000004",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "보도자료",
+    "title": "“디지털 건설기준으로, 설계·시공을 보다 효율적이고 안전하게”",
+    "date": "2026-12-08",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092714&src=text&kw=000004",
     "tags": [
       "정책",
       "건설"
@@ -463,39 +507,6 @@
   },
   {
     "source": "국토교통부",
-    "category": "공지사항",
-    "title": "서부권 광역급행철도 건설사업 전략환경영향평가항목 등 결정내용 공개",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270721&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "부동산투자회사 변경등록 공고(㈜민간임대허브제4호위탁관리부동산투자회사)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270730&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "부동산투자회사 변경등록 공고(㈜민간임대허브제5호위탁관리부동산투자회사)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270731&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "보도자료",
     "title": "국민 아이디어로 더 안전한 건설현장 만든다",
     "date": "2026-12-04",
@@ -623,17 +634,6 @@
     "url": "https://www.csi.go.kr/community/dataOnlyView.do?bbs_id=data&bbt_no=149738",
     "tags": [
       "안전",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "보도자료",
-    "title": "항공권 총액운임 실태점검… 기준 위반 15개사 적발",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092694&src=text&kw=000004",
-    "tags": [
-      "정책",
       "건설"
     ]
   },
