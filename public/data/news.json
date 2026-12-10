@@ -1,6 +1,127 @@
 [
   {
     "source": "국토교통부",
+    "category": "보도자료",
+    "title": "[해명] 2차 공공기관 지방이전 계획의 발표 시기 및 종전부동산 처리 방안은 확정된 바 없습니다.",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092722&src=text&kw=000004",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "공공주택건설 사업계획 변경승인(인천남동도시첨단 A-1BL)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270724&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "공공주택건설 사업계획 변경승인 (서울노원)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270745&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "대구연경 공공주택지구 지구계획 변경(16차) 승인",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270741&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "공공주택건설 사업계획 변경승인 (국토지리정보원 공공청사 및 행복주택)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270725&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "유료도로 통행료의 수납에 관한 공고",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270661&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "공공주택건설 사업계획 변경승인 (충북혁신 클러스터)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270723&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "건설신기술 보호기간 연장 신청(2840)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270660&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "건설신기술 보호기간 연장(2808)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270641&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "건설신기술 지정(2768)",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270642&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "남양주다산지금 공공주택지구 지구계획 변경(15차) 승인",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270744&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
     "category": "공지사항",
     "title": "공공주택건설 사업계획 변경 승인(전주동서학)",
     "date": "2026-12-09",
@@ -353,17 +474,6 @@
   },
   {
     "source": "국토교통부",
-    "category": "공지사항",
-    "title": "도심 공공주택 복합지구 후보지 선정 변경 공고",
-    "date": "2026-12-07",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270726&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "보도자료",
     "title": "“철도 안전 사각지대 없앤다” 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단",
     "date": "2026-12-07",
@@ -434,94 +544,6 @@
     "title": "[설명] ‘제5차 국가철도망 구축계획(’26~‘35)(안)’에는 주요 병목구간 개선, 5극3특 국토균형발전을 위해 필요한 사업을 반영했습니다.",
     "date": "2026-12-05",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092704&src=text&kw=000004",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "나주시 빛가람에너지클러스터 투자선도지구 지정(변경)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270623&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "제주영어교육도시 도시개발사업 개발계획 수립(변경), 실시계획(변경) 인가 및 지형도시면 고시",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270603&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "충청북도 영동 레인보우 힐링타운 투자선도지구 지정(변경)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270622&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "전남광주통합특별시 진도 해양복합관광 투자선도지구 지정(변경)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270624&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "건설신기술 지정(2782)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270593&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "전남광주통합특별시 함평 축산특화산업 투자선도지구 지정(변경)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270625&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "국가공간정보통합체계 구축·운영 수탁기관 지정 고시",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270669&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "건설신기술 지정(2788)",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270594&mode=view&src=text&kw=000001",
     "tags": [
       "정책",
       "건설"
@@ -606,17 +628,6 @@
   },
   {
     "source": "국토교통부",
-    "category": "공지사항",
-    "title": "제5차 국가철도망 구축계획(’26~’35) 공청회 발표(안) 공개",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270734&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "보도자료",
     "title": "국민 아이디어로 더 안전한 건설현장 만든다",
     "date": "2026-12-04",
@@ -654,17 +665,6 @@
     "title": "[참고] 2027년 화물자동차 안전운임 확정",
     "date": "2026-12-03",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092696&src=text&kw=000004",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "보도자료",
-    "title": "[참고] 새만금국제공항 기본계획 취소 판결에 상고",
-    "date": "2026-12-03",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092693&src=text&kw=000004",
     "tags": [
       "정책",
       "건설"
