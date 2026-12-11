@@ -1,6 +1,61 @@
 [
   {
     "source": "국토교통부",
+    "category": "공지사항",
+    "title": "고양창릉 공공주택지구 지구계획 변경(5차) 승인",
+    "date": "2026-12-11",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270743&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "일반철도 진입로 및 방재구난지역 건설공사 실시계획(변경) 고시",
+    "date": "2026-12-11",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270666&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "「2027년 도시재생혁신지구(국가시범지구)」공모 공고",
+    "date": "2026-12-11",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270784&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "공지사항",
+    "title": "공공주택건설 사업계획 변경승인(수원당수 A-5BL)",
+    "date": "2026-12-11",
+    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270719&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "CSI",
+    "category": "공지사항",
+    "title": "2026_안전점검 결과보고서 주요 질의 사례",
+    "date": "2026-12-11",
+    "url": "https://www.csi.go.kr/community/noticeOnlyView.do?bbs_id=noti&bbt_no=149815",
+    "tags": [
+      "안전",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
     "category": "보도자료",
     "title": "[해명] 2차 공공기관 지방이전 계획의 발표 시기 및 종전부동산 처리 방안은 확정된 바 없습니다.",
     "date": "2026-12-10",
@@ -170,6 +225,28 @@
     "title": "행정처분 알림(전ㅇ식)",
     "date": "2026-12-10",
     "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270742&mode=view&src=text&kw=000001",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "보도자료",
+    "title": "주거복지사, 공인중개사도 이웃 지키는 복지 안전망 역할 수행한다",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092725&src=text&kw=000004",
+    "tags": [
+      "정책",
+      "건설"
+    ]
+  },
+  {
+    "source": "국토교통부",
+    "category": "보도자료",
+    "title": "‘27년 문화선도산단 선정 합동 공모 추진",
+    "date": "2026-12-10",
+    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092724&src=text&kw=000004",
     "tags": [
       "정책",
       "건설"
@@ -441,50 +518,6 @@
   },
   {
     "source": "국토교통부",
-    "category": "공지사항",
-    "title": "성남금토 공공주택지구 지정 변경(4차), 지구계획 변경(6차) 및 주택지구 밖의 사업 변경(3차) 승인",
-    "date": "2026-12-07",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270627&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "대구 국가산업단지 산업단지계획 변경(24차)",
-    "date": "2026-12-07",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270628&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "공공주택건설 사업계획 승인(양주회천 A-23BL)",
-    "date": "2026-12-07",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270663&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "공지사항",
-    "title": "부동산투자회사 영업인가 공고((주)명품대한제67호위탁관리부동산투자회사)",
-    "date": "2026-12-07",
-    "url": "https://www.molit.go.kr/USR/BORD0201/m_69/BRD.jsp?idx=270668&mode=view&src=text&kw=000001",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
     "category": "보도자료",
     "title": "국토부, 도심항공교통 상용화 준비 본격화... 서비스 예정 노선에서 실증한다",
     "date": "2026-12-07",
@@ -643,28 +676,6 @@
     "title": "[설명] 2차 공공기관 지방 이전을 통해 혁신도시의 자생적 성장 기반을 강화하겠습니다",
     "date": "2026-12-04",
     "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092703&src=text&kw=000004",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "보도자료",
-    "title": "[설명] 국토부는 도심복합사업의 시공사 참여 확대를 위해 적극 노력하고 있습니다.",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092699&src=text&kw=000004",
-    "tags": [
-      "정책",
-      "건설"
-    ]
-  },
-  {
-    "source": "국토교통부",
-    "category": "보도자료",
-    "title": "[참고] GTX A·B·C 연장사업 ‘원인자 부담’으로 차질 없이 추진 중",
-    "date": "2026-12-04",
-    "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092698&src=text&kw=000004",
     "tags": [
       "정책",
       "건설"
@@ -1570,17 +1581,6 @@
     "tags": [
       "건설",
       "협회"
-    ]
-  },
-  {
-    "source": "CSI",
-    "category": "공지사항",
-    "title": "건설현장 및 야외작업장 온열질환 예방을 위한 폭염 대비 핵심 안전수칙",
-    "date": "2026-08-06",
-    "url": "https://www.csi.go.kr/community/noticeOnlyView.do?bbs_id=noti&bbt_no=148669",
-    "tags": [
-      "안전",
-      "건설"
     ]
   },
   {
