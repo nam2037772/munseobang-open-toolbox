@@ -1,55 +1,5 @@
 [
   {
-    "runAt": "2026-12-16T10:35:33.505Z",
-    "sources": [
-      {
-        "name": "국토교통부 보도자료",
-        "status": "error",
-        "count": 0,
-        "error": "fetch failed",
-        "tookMs": 10541
-      },
-      {
-        "name": "국토교통부 공지사항",
-        "status": "error",
-        "count": 0,
-        "error": "fetch failed",
-        "tookMs": 10494
-      },
-      {
-        "name": "대한건설협회 공지사항",
-        "status": "ok",
-        "count": 13,
-        "tookMs": 2940
-      },
-      {
-        "name": "대한건설협회 보도자료",
-        "status": "ok",
-        "count": 10,
-        "tookMs": 1049
-      },
-      {
-        "name": "대한건축사협회 공지사항",
-        "status": "ok",
-        "count": 10,
-        "tookMs": 1851
-      },
-      {
-        "name": "CSI 공지사항",
-        "status": "ok",
-        "count": 10,
-        "tookMs": 1436
-      },
-      {
-        "name": "CSI 자료실",
-        "status": "ok",
-        "count": 10,
-        "tookMs": 620
-      }
-    ],
-    "totalItems": 166
-  },
-  {
     "runAt": "2026-12-16T20:31:54.153Z",
     "sources": [
       {
@@ -1457,6 +1407,54 @@
         "status": "ok",
         "count": 10,
         "tookMs": 1296
+      }
+    ],
+    "totalItems": 167
+  },
+  {
+    "runAt": "2026-12-31T04:20:55.140Z",
+    "sources": [
+      {
+        "name": "국토교통부 보도자료",
+        "status": "ok",
+        "count": 10,
+        "tookMs": 2671
+      },
+      {
+        "name": "국토교통부 공지사항",
+        "status": "ok",
+        "count": 10,
+        "tookMs": 2559
+      },
+      {
+        "name": "대한건설협회 공지사항",
+        "status": "ok",
+        "count": 0,
+        "tookMs": 2248
+      },
+      {
+        "name": "대한건설협회 보도자료",
+        "status": "ok",
+        "count": 0,
+        "tookMs": 1352
+      },
+      {
+        "name": "대한건축사협회 공지사항",
+        "status": "ok",
+        "count": 10,
+        "tookMs": 1475
+      },
+      {
+        "name": "CSI 공지사항",
+        "status": "ok",
+        "count": 10,
+        "tookMs": 1371
+      },
+      {
+        "name": "CSI 자료실",
+        "status": "ok",
+        "count": 10,
+        "tookMs": 697
       }
     ],
     "totalItems": 167
