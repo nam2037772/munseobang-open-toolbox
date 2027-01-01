@@ -1,53 +1,5 @@
 [
   {
-    "runAt": "2026-12-17T03:54:47.157Z",
-    "sources": [
-      {
-        "name": "국토교통부 보도자료",
-        "status": "ok",
-        "count": 10,
-        "tookMs": 2054
-      },
-      {
-        "name": "국토교통부 공지사항",
-        "status": "ok",
-        "count": 10,
-        "tookMs": 2807
-      },
-      {
-        "name": "대한건설협회 공지사항",
-        "status": "ok",
-        "count": 13,
-        "tookMs": 2083
-      },
-      {
-        "name": "대한건설협회 보도자료",
-        "status": "ok",
-        "count": 10,
-        "tookMs": 1429
-      },
-      {
-        "name": "대한건축사협회 공지사항",
-        "status": "ok",
-        "count": 10,
-        "tookMs": 1910
-      },
-      {
-        "name": "CSI 공지사항",
-        "status": "ok",
-        "count": 10,
-        "tookMs": 1251
-      },
-      {
-        "name": "CSI 자료실",
-        "status": "ok",
-        "count": 10,
-        "tookMs": 557
-      }
-    ],
-    "totalItems": 166
-  },
-  {
     "runAt": "2026-12-17T17:25:02.835Z",
     "sources": [
       {
@@ -1453,6 +1405,54 @@
         "status": "ok",
         "count": 10,
         "tookMs": 1073
+      }
+    ],
+    "totalItems": 167
+  },
+  {
+    "runAt": "2027-01-01T04:39:19.793Z",
+    "sources": [
+      {
+        "name": "국토교통부 보도자료",
+        "status": "ok",
+        "count": 10,
+        "tookMs": 2756
+      },
+      {
+        "name": "국토교통부 공지사항",
+        "status": "ok",
+        "count": 10,
+        "tookMs": 1871
+      },
+      {
+        "name": "대한건설협회 공지사항",
+        "status": "ok",
+        "count": 0,
+        "tookMs": 1797
+      },
+      {
+        "name": "대한건설협회 보도자료",
+        "status": "ok",
+        "count": 0,
+        "tookMs": 1029
+      },
+      {
+        "name": "대한건축사협회 공지사항",
+        "status": "ok",
+        "count": 10,
+        "tookMs": 1318
+      },
+      {
+        "name": "CSI 공지사항",
+        "status": "ok",
+        "count": 10,
+        "tookMs": 1129
+      },
+      {
+        "name": "CSI 자료실",
+        "status": "ok",
+        "count": 10,
+        "tookMs": 646
       }
     ],
     "totalItems": 167
